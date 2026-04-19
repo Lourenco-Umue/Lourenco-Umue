@@ -2,7 +2,7 @@
 
 **`Full Stack Developer 💻🚀`**
 
-Hello! My name is Lourenço Umue, I’m 19 years old and I’m a passionate developer focused on Front-end and Mobile development. I mainly work with ReactJS and React Native, building modern, responsive, and user-friendly interfaces. I also have knowledge in Back-end development using PHP and NodeJS, which allows me to integrate APIs and build complete solutions when needed. I have experience with HTML, CSS, JavaScript, TailwindCSS, Bootstrap, and ElectronJS, creating efficient and cross-platform applications. I’m always looking for new challenges and learning opportunities to grow as a developer and contribute to innovative projects. 🚀💻📱
+Hello! My name is Lourenço Umue, I’m 20 years old and I’m a passionate developer focused on Front-end and Mobile development. I mainly work with ReactJS and React Native, building modern, responsive, and user-friendly interfaces. I also have knowledge in Back-end development using PHP and NodeJS, which allows me to integrate APIs and build complete solutions when needed. I have experience with HTML, CSS, JavaScript, TailwindCSS, Bootstrap, and ElectronJS, creating efficient and cross-platform applications. I’m always looking for new challenges and learning opportunities to grow as a developer and contribute to innovative projects. 🚀💻📱
 
 <p align="left">
    
